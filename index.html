@@ -5,88 +5,107 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matteo’s repository</title>
 <meta name="description" content="Android apps, desktop programs and 3D printing tools, with the code on GitHub.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#131b24">
 <link rel="icon" href="data:,">
-<link rel="preload" href="font/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script src="aggiorna.js" defer></script>
 </head>
 <body>
-<header class="testata">
-  <h1>Projects</h1>
-  <p>Matteo’s repository. All the code is on <a href="https://github.com/mattcoc">GitHub</a>.</p>
-</header>
-
-<main>
-  <article class="progetto largo" data-repo="ElettroSim">
-    <a class="figura" href="https://mattcoc.github.io/ElettroSim/" tabindex="-1" aria-hidden="true"><img src="img/elettrosim.webp" width="1280" height="764" alt="" fetchpriority="high"></a>
-    <div class="testo">
-      <h2>ElettroSim</h2>
-      <p>Draw an electrical diagram, press Simulate and see which wires go live. It covers home and industrial wiring, PLC ladder logic, GRAFCET and pneumatics.</p>
-      <p class="azioni"><a class="pulsante" href="https://mattcoc.github.io/ElettroSim/">Open ElettroSim</a> <a class="codice" href="https://github.com/mattcoc/ElettroSim">Code<span class="nascosto"> of ElettroSim</span> on GitHub</a></p>
-    </div>
-    <dl class="cartiglio">
-      <div><dt>Runs on</dt><dd>Browser, phones included</dd></div>
-      <div><dt>Written in</dt><dd>JavaScript</dd></div>
-      <div><dt>Updated</dt><dd><time datetime="2026-10-23">23 Oct 2026</time></dd></div>
-    </dl>
-  </article>
-
-  <article class="progetto" data-repo="Stilo">
-    <a class="figura quadra" href="https://github.com/mattcoc/Stilo" tabindex="-1" aria-hidden="true"><img src="img/stilo.webp" width="768" height="768" alt="" loading="lazy"></a>
-    <div class="testo">
-      <h2>Stilo</h2>
-      <p>Handwritten notes on a tablet, with a pen. You can annotate PDFs, keep notebooks in folders and back up to Nextcloud.</p>
-      <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/Stilo/releases/latest">Download Stilo</a> <a class="codice" href="https://github.com/mattcoc/Stilo">Code<span class="nascosto"> of Stilo</span> on GitHub</a></p>
-    </div>
-    <dl class="cartiglio">
-      <div><dt>Runs on</dt><dd>Android tablets</dd></div>
-      <div><dt>Written in</dt><dd>Kotlin</dd></div>
-      <div><dt>Updated</dt><dd><time datetime="2026-12-26">26 Dec 2026</time></dd></div>
-    </dl>
-  </article>
-
-  <article class="progetto" data-repo="cv-next">
-    <a class="figura quadra telefoni" href="https://github.com/mattcoc/cv-next" tabindex="-1" aria-hidden="true"><img src="img/cvnext-oggi.webp" width="480" height="1067" alt="" loading="lazy"><img src="img/cvnext-voti.webp" width="480" height="1067" alt="" loading="lazy"></a>
-    <div class="testo">
-      <h2>CV Next</h2>
-      <p>A handier app for ClasseViva, the Italian school register: grades and averages, planner, notice board, absences and notifications. It is not an official app.</p>
-      <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/cv-next/releases/latest">Download CV Next</a> <a class="codice" href="https://github.com/mattcoc/cv-next">Code<span class="nascosto"> of CV Next</span> on GitHub</a></p>
-    </div>
-    <dl class="cartiglio">
-      <div><dt>Runs on</dt><dd>Android</dd></div>
-      <div><dt>Written in</dt><dd>Kotlin</dd></div>
-      <div><dt>Updated</dt><dd><time datetime="2026-10-20">20 Oct 2026</time></dd></div>
-    </dl>
-  </article>
-
-  <article class="progetto largo" data-repo="QuestPilot">
-    <a class="figura" href="https://github.com/mattcoc/QuestPilot" tabindex="-1" aria-hidden="true"><img src="img/questpilot.webp" width="1200" height="720" alt="" loading="lazy"></a>
-    <div class="testo">
-      <h2>QuestPilot</h2>
-      <p>A bot that plays Brawl Stars to finish your quests: it reads them from the screen, picks the right brawler and plays. Supercell forbids bots and can ban accounts that use them.</p>
-      <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/QuestPilot/releases/latest">Download QuestPilot</a> <a class="codice" href="https://github.com/mattcoc/QuestPilot">Code<span class="nascosto"> of QuestPilot</span> on GitHub</a></p>
-    </div>
-    <dl class="cartiglio">
-      <div><dt>Runs on</dt><dd>Windows, with an Android emulator</dd></div>
-      <div><dt>Written in</dt><dd>Python</dd></div>
-      <div><dt>Updated</dt><dd><time datetime="2026-12-28">28 Dec 2026</time></dd></div>
-    </dl>
-  </article>
-
-  <section class="altri" aria-labelledby="altri">
-    <h2 id="altri">More projects</h2>
-    <ul id="lista">
-      <li data-repo="Mirroring"><h3><a href="https://github.com/mattcoc/Mirroring">Mirroring</a></h3><p>Shows the screen of one Android phone or tablet on another and controls it by touch.</p><span class="dati">Kotlin, <time datetime="2026-10-19">19 Oct 2026</time></span></li>
-      <li data-repo="Printcam"><h3><a href="https://github.com/mattcoc/Printcam">PrintCam</a></h3><p>One iPhone films the 3D printer, the other shows the live view and adjusts the light.</p><span class="dati">Swift, <time datetime="2026-11-20">20 Nov 2026</time></span></li>
-      <li data-repo="stealth-browser"><h3><a href="https://github.com/mattcoc/stealth-browser">Stealth Browser</a></h3><p>A Windows browser that does not show up in screenshots or screen sharing.</p><span class="dati">Python, <time datetime="2026-10-30">30 Oct 2026</time></span></li>
-      <li data-repo="artistgrid-android-old"><h3><a href="https://github.com/mattcoc/artistgrid-android-old">ArtistGrid for Android</a></h3><p>Unofficial app to browse and listen to the ArtistGrid collections.</p><span class="dati">JavaScript, <time datetime="2026-10-10">10 Oct 2026</time></span></li>
-      <li data-repo="Spotify-Playlist-downloader"><h3><a href="https://github.com/mattcoc/Spotify-Playlist-downloader">Spotify Playlist Downloader</a></h3><p>Script that downloads the tracks of a playlist from its link, using spotDL.</p><span class="dati">Python, <time datetime="2026-08-17">17 Aug 2026</time></span></li>
-      <li data-repo="rubbs3d-slicer-api"><h3><a href="https://github.com/mattcoc/rubbs3d-slicer-api">RUBBS3D Slicer API</a></h3><p>Takes an STL or 3MF file and works out its volume for 3D printing.</p><span class="dati">Python, <time datetime="2026-08-02">2 Aug 2026</time></span></li>
+<div class="editor">
+  <nav class="file" aria-label="Projects">
+    <p><a href="https://github.com/mattcoc">mattcoc</a>/</p>
+    <ul id="albero">
+      <li><a href="#ElettroSim">ElettroSim<span class="est">.js</span></a></li>
+      <li><a href="#Stilo">Stilo<span class="est">.kt</span></a></li>
+      <li><a href="#cv-next">cv-next<span class="est">.kt</span></a></li>
+      <li><a href="#QuestPilot">QuestPilot<span class="est">.py</span></a></li>
+      <li><a href="#Mirroring">Mirroring<span class="est">.kt</span></a></li>
+      <li><a href="#Printcam">Printcam<span class="est">.swift</span></a></li>
+      <li><a href="#stealth-browser">stealth-browser<span class="est">.py</span></a></li>
+      <li><a href="#artistgrid-android-old">artistgrid-android-old<span class="est">.js</span></a></li>
+      <li><a href="#Spotify-Playlist-downloader">Spotify-Playlist-downloader<span class="est">.py</span></a></li>
+      <li><a href="#rubbs3d-slicer-api">rubbs3d-slicer-api<span class="est">.py</span></a></li>
     </ul>
-  </section>
-</main>
+  </nav>
 
-<footer><a href="https://github.com/mattcoc">github.com/mattcoc</a></footer>
+  <main>
+    <header>
+      <h1>Projects</h1>
+      <p>Matteo’s repository. All the code is on <a href="https://github.com/mattcoc">GitHub</a>.</p>
+    </header>
+
+    <article class="progetto" id="ElettroSim" data-repo="ElettroSim">
+      <div class="testo">
+        <h2>ElettroSim</h2>
+        <p>Draw an electrical diagram, press Simulate and see which wires go live. It covers home and industrial wiring, PLC ladder logic, GRAFCET and pneumatics.</p>
+        <dl class="codice">
+          <div><dt>runs_on</dt><dd class="stringa">Browser, phones included</dd></div>
+          <div><dt>language</dt><dd class="stringa">JavaScript</dd></div>
+          <div><dt>updated</dt><dd><time datetime="2026-10-23">2026-10-23</time></dd></div>
+        </dl>
+        <p class="azioni"><a class="pulsante" href="https://mattcoc.github.io/ElettroSim/">Open ElettroSim</a> <a href="https://github.com/mattcoc/ElettroSim">Code<span class="nascosto"> of ElettroSim</span> on GitHub</a></p>
+      </div>
+      <a class="figura" href="https://mattcoc.github.io/ElettroSim/" tabindex="-1" aria-hidden="true"><img src="img/elettrosim.webp" width="1280" height="764" alt="" fetchpriority="high"></a>
+    </article>
+
+    <article class="progetto" id="Stilo" data-repo="Stilo">
+      <div class="testo">
+        <h2>Stilo</h2>
+        <p>Handwritten notes on a tablet, with a pen. You can annotate PDFs, keep notebooks in folders and back up to Nextcloud.</p>
+        <dl class="codice">
+          <div><dt>runs_on</dt><dd class="stringa">Android tablets</dd></div>
+          <div><dt>language</dt><dd class="stringa">Kotlin</dd></div>
+          <div><dt>updated</dt><dd><time datetime="2026-12-26">2026-12-26</time></dd></div>
+        </dl>
+        <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/Stilo/releases/latest">Download Stilo</a> <a href="https://github.com/mattcoc/Stilo">Code<span class="nascosto"> of Stilo</span> on GitHub</a></p>
+      </div>
+      <a class="figura ritaglio" href="https://github.com/mattcoc/Stilo" tabindex="-1" aria-hidden="true"><img src="img/stilo.webp" width="724" height="724" alt="" loading="lazy"></a>
+    </article>
+
+    <article class="progetto" id="cv-next" data-repo="cv-next">
+      <div class="testo">
+        <h2>CV Next</h2>
+        <p>A handier app for ClasseViva, the Italian school register: grades and averages, planner, notice board, absences and notifications. It is not an official app.</p>
+        <dl class="codice">
+          <div><dt>runs_on</dt><dd class="stringa">Android</dd></div>
+          <div><dt>language</dt><dd class="stringa">Kotlin</dd></div>
+          <div><dt>updated</dt><dd><time datetime="2026-10-20">2026-10-20</time></dd></div>
+        </dl>
+        <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/cv-next/releases/latest">Download CV Next</a> <a href="https://github.com/mattcoc/cv-next">Code<span class="nascosto"> of CV Next</span> on GitHub</a></p>
+      </div>
+      <a class="figura ritaglio telefoni" href="https://github.com/mattcoc/cv-next" tabindex="-1" aria-hidden="true"><img src="img/cvnext-oggi.webp" width="480" height="1067" alt="" loading="lazy"><img src="img/cvnext-voti.webp" width="480" height="1067" alt="" loading="lazy"></a>
+    </article>
+
+    <article class="progetto" id="QuestPilot" data-repo="QuestPilot">
+      <div class="testo">
+        <h2>QuestPilot</h2>
+        <p>A bot that plays Brawl Stars to finish your quests: it reads them from the screen, picks the right brawler and plays. Supercell forbids bots and can ban accounts that use them.</p>
+        <dl class="codice">
+          <div><dt>runs_on</dt><dd class="stringa">Windows, with an Android emulator</dd></div>
+          <div><dt>language</dt><dd class="stringa">Python</dd></div>
+          <div><dt>updated</dt><dd><time datetime="2026-12-28">2026-12-28</time></dd></div>
+        </dl>
+        <p class="azioni"><a class="pulsante" href="https://github.com/mattcoc/QuestPilot/releases/latest">Download QuestPilot</a> <a href="https://github.com/mattcoc/QuestPilot">Code<span class="nascosto"> of QuestPilot</span> on GitHub</a></p>
+      </div>
+      <a class="figura" href="https://github.com/mattcoc/QuestPilot" tabindex="-1" aria-hidden="true"><img src="img/questpilot.webp" width="1200" height="720" alt="" loading="lazy"></a>
+    </article>
+
+    <section class="altri" aria-labelledby="altri">
+      <h2 id="altri">More projects</h2>
+      <ul id="lista">
+        <li id="Mirroring" data-repo="Mirroring"><h3><a href="https://github.com/mattcoc/Mirroring">Mirroring</a></h3><p>Shows the screen of one Android phone or tablet on another and controls it by touch.</p><span class="dati"><span class="stringa">Kotlin</span> <time datetime="2026-10-19">2026-10-19</time></span></li>
+        <li id="Printcam" data-repo="Printcam"><h3><a href="https://github.com/mattcoc/Printcam">PrintCam</a></h3><p>One iPhone films the 3D printer, the other shows the live view and adjusts the light.</p><span class="dati"><span class="stringa">Swift</span> <time datetime="2026-11-20">2026-11-20</time></span></li>
+        <li id="stealth-browser" data-repo="stealth-browser"><h3><a href="https://github.com/mattcoc/stealth-browser">Stealth Browser</a></h3><p>A Windows browser that does not show up in screenshots or screen sharing.</p><span class="dati"><span class="stringa">Python</span> <time datetime="2026-10-30">2026-10-30</time></span></li>
+        <li id="artistgrid-android-old" data-repo="artistgrid-android-old"><h3><a href="https://github.com/mattcoc/artistgrid-android-old">ArtistGrid for Android</a></h3><p>Unofficial app to browse and listen to the ArtistGrid collections.</p><span class="dati"><span class="stringa">JavaScript</span> <time datetime="2026-10-10">2026-10-10</time></span></li>
+        <li id="Spotify-Playlist-downloader" data-repo="Spotify-Playlist-downloader"><h3><a href="https://github.com/mattcoc/Spotify-Playlist-downloader">Spotify Playlist Downloader</a></h3><p>Script that downloads the tracks of a playlist from its link, using spotDL.</p><span class="dati"><span class="stringa">Python</span> <time datetime="2026-08-17">2026-08-17</time></span></li>
+        <li id="rubbs3d-slicer-api" data-repo="rubbs3d-slicer-api"><h3><a href="https://github.com/mattcoc/rubbs3d-slicer-api">RUBBS3D Slicer API</a></h3><p>Takes an STL or 3MF file and works out its volume for 3D printing.</p><span class="dati"><span class="stringa">Python</span> <time datetime="2026-08-02">2026-08-02</time></span></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<footer><a href="https://github.com/mattcoc">github.com/mattcoc</a><span><span id="conta">10</span> repositories</span></footer>
 </body>
 </html>
