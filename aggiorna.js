@@ -1,4 +1,5 @@
-// Chiede a GitHub le repo pubbliche: aggiorna le date e mette quelle nuove in cima a "More projects".
+// Chiede a GitHub le repo pubbliche: aggiorna le date, mette quelle nuove in cima a "More projects"
+// e toglie quelle eliminate o diventate private.
 // Se GitHub non risponde resta la pagina così com'è, che è già completa.
 const UTENTE = 'mattcoc';
 const ESTENSIONI = { JavaScript: 'js', TypeScript: 'ts', Kotlin: 'kt', Java: 'java', Python: 'py', Swift: 'swift', Rust: 'rs', Go: 'go', HTML: 'html', CSS: 'css', Shell: 'sh', C: 'c', 'C++': 'cpp', 'C#': 'cs' };
@@ -36,9 +37,12 @@ async function aggiorna() {
   const risposta = await fetch(`https://api.github.com/users/${UTENTE}/repos?per_page=100&sort=pushed`);
   if (!risposta.ok) return;
   const inPagina = new Map([...document.querySelectorAll('[data-repo]')].map(e => [e.dataset.repo.toLowerCase(), e]));
+  const pubbliche = await risposta.json();
+  const nomi = new Set();
   const nuove = [];
-  for (const repo of await risposta.json()) {
+  for (const repo of pubbliche) {
     const nome = repo.name.toLowerCase();
+    nomi.add(nome);
     const elemento = inPagina.get(nome);
     if (elemento) elemento.querySelector('time').replaceWith(creaTempo(repo.pushed_at));
     else if (!repo.fork && nome !== `${UTENTE}.github.io` && nome !== UTENTE) nuove.push(repo);
@@ -46,6 +50,16 @@ async function aggiorna() {
   const primaDellaLista = albero.querySelector(`a[href="#${lista.firstElementChild.id}"]`).parentElement;
   primaDellaLista.before(...nuove.map(creaFile));
   lista.prepend(...nuove.map(creaRiga));
+
+  // Con 0 repo o con una pagina piena (100) l'elenco può essere incompleto: in quel caso non si toglie niente.
+  if (pubbliche.length > 0 && pubbliche.length < 100) {
+    for (const [nome, elemento] of inPagina) {
+      if (nomi.has(nome)) continue;
+      albero.querySelector(`a[href="#${elemento.id}"]`).parentElement.remove();
+      elemento.remove();
+    }
+  }
+  lista.closest('section').hidden = lista.children.length === 0;
   document.getElementById('conta').textContent = document.querySelectorAll('[data-repo]').length;
 }
 
