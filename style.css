@@ -73,11 +73,12 @@ header p{margin-top:16px;font-size:1.1875rem}
 .altri ul{margin-top:20px}
 .altri li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) auto;gap:2px 28px;align-items:baseline;padding:10px 0}
 .altri li+li{border-top:1px solid var(--riga)}
-.altri h3 a{display:inline-block;padding-block:9px}
+.altri h3 a{display:inline-block;padding-block:12px}
 .altri li:target h3 a{color:var(--ambra)}
 .dati{display:grid;grid-template-columns:11ch 10ch;gap:1ch;font-size:.875rem}
 
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding:4px 24px;background:var(--lato);border-top:1px solid var(--riga);color:var(--simbolo);font-size:.875rem;line-height:40px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding:4px 24px;background:var(--lato);border-top:1px solid var(--riga);color:var(--simbolo);font-size:.875rem;line-height:44px}
+footer a{display:inline-block}
 
 @media (max-width:1100px){
   .progetto{grid-template-columns:minmax(0,1fr)}
